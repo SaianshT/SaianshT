@@ -11,7 +11,7 @@
 
 ## Featured Engineering Projects
 
-A curated collection of four original engineering systems spanning wearable embedded computing, mechanical design patents, multi-agent AI platforms, and high-performance web applications.
+A curated collection of four original engineering systems spanning wearable embedded computing, mechanical design patents, multi-agent AI platforms, and web applications.
 
 <table align="center" width="100%">
   <tr>
